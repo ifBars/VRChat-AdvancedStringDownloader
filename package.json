@@ -1,0 +1,24 @@
+{
+    "name": "com.ifbars.advancedstringloader",
+    "version": "1.2.0",
+    "displayName": "Advanced String Loader",
+    "description": "Advanced string loading system with advanced segmenting and parsing capabilities",
+    "unity": "2019.4",
+    "author": {
+        "name": "ifBars",
+        "email": "ifbars@github.com",
+        "url": "https://ifbars.github.io"
+    },
+    "dependencies": {
+        "com.vrchat.udonsharp": "1.1.0"
+    },
+    "scopedRegistries": [
+        {
+            "name": "VRChat",
+            "url": "https://packages.vrchat.com/",
+            "scopes": [
+                "com.vrchat"
+            ]
+        }
+    ]
+}
